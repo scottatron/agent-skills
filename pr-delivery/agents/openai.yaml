@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR delivery"
+  short_description: "Handle reviews and checks until a PR is ready to merge"
+  default_prompt: "Use $pr-delivery to carry this PR through review and CI until it is ready to merge."
