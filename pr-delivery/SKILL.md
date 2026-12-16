@@ -1,9 +1,9 @@
 ---
-name: pr-follow-through
+name: pr-delivery
 description: "Carry a pull request through review and CI until it is ready to merge. Use when opening or updating a PR and the task expects the agent to handle reviewer feedback, review threads, and checks."
 ---
 
-# PR follow-through
+# PR delivery
 
 Own the pull request until it is ready to merge. Opening it starts the work; do not merge it unless the user explicitly asks.
 
