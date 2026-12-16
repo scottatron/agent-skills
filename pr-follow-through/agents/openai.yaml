@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR follow-through"
+  short_description: "Handle reviews and checks until a PR is ready to merge"
+  default_prompt: "Use $pr-follow-through to carry this PR through review and CI until it is ready to merge."
